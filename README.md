@@ -11,10 +11,23 @@ The **Fake News Detection App** is a machine learning-powered tool designed to i
 - User-friendly interface for seamless interaction.
 - High accuracy with an ML model trained on diverse datasets.
 
-## ⚙️ How It Works
-1. **Data Preprocessing**: The input text is cleaned, tokenized, and transformed into numerical features.
-2. **Model Prediction**: The processed text is analyzed using a pre-trained machine learning model.
-3. **Result**: The app outputs whether the news is *Fake* or *Real* on the Terminal.... (If we are lucky I shall be able to make Streamlit work to produce an output on the UI).
+## How it works
+
+The article becomes numbers, a decision tree reads them.
+
+<a href=".github/flow.svg"><picture><source media="(max-width: 600px)" srcset=".github/flow-phone.svg"><img src=".github/flow.svg" width="100%" alt="How Fake news check works: Paste an article, then Strip the text, then Weigh the words, then Decision tree, then Reliable or not, then Labelled news, then Training"></picture></a>
+
+<details><summary>The same steps in words, with the files that do them</summary>
+
+1. **Paste an article.** Into the Streamlit page. <sub>you</sub> [`app.py`](app.py)
+2. **Strip the text.** Small words out, endings cut off. <sub>server</sub> [`app.py`](app.py)
+3. **Weigh the words.** Rare words count more (TF-IDF). <sub>server</sub> [`app.py`](app.py)
+4. **Decision tree.** Scikit-learn, trained before. <sub>Model</sub> [`app.py`](app.py)
+5. **Reliable or not.** The answer on the page. <sub>Answer</sub> [`app.py`](app.py)
+6. **Labelled news.** Real and fake, 80% to learn from. <sub>data</sub> [`Model_Training.ipynb`](Model_Training.ipynb)
+7. **Training.** A notebook saves words and tree. <sub>Notebook</sub> [`Model_Training.ipynb`](Model_Training.ipynb) → step 3
+
+</details>
 
 ## 🚀 Technologies Used
 - **Backend**: Python
