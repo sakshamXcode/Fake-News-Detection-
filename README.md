@@ -1,3 +1,5 @@
+<img src=".github/banner.webp" alt="Fake news detector" width="100%">
+
 # 📰 Fake News Detection App
 
 ## 🌟 Introduction
@@ -25,7 +27,7 @@ The **Fake News Detection App** is a machine learning-powered tool designed to i
 ## ⚒️ Installation and Setup
 1. Clone this repository:
    ```bash
-   git clone https://github.com/your-username/fake-news-detection.git
+   git clone https://github.com/sakshamXcode/Fake-News-Detection-.git
    ```
 2. Navigate to the project directory:
    ```bash
