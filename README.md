@@ -11,11 +11,19 @@ The **Fake News Detection App** is a machine learning-powered tool designed to i
 - User-friendly interface for seamless interaction.
 - High accuracy with an ML model trained on diverse datasets.
 
+## See it at work
+
+<picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset=".github/film-phone-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset=".github/film-still.webp"><source media="(max-width: 600px)" srcset=".github/film-phone.webp"><img src=".github/film.webp" width="100%" alt="Fake news check. What: Paste an article. It becomes numbers, and a decision tree says reliable or unreliable. Why: Nobody has time to check every article that lands in the family group. How: 1. Paste an article. The words are turned into numbers. Rare words weigh more than common ones. 2. A decision tree answers. It learned from labelled news. Loud promises look like the fake ones. 3. Now a calm one. It judges how a text is written. It does not check if it is true."></picture>
+
+## Who it is for
+
+<picture><source media="(max-width: 600px)" srcset=".github/use-phone.svg"><img src=".github/use.svg" width="100%" alt="Who it is for. Somebody in a loud family group who wants a second opinion on an article. A student who wants to see how text becomes numbers. A teacher who wants to show what a model can judge, and what not."></picture>
+
 ## How it works
 
 The article becomes numbers, a decision tree reads them.
 
-<a href=".github/flow.svg"><picture><source media="(max-width: 600px)" srcset=".github/flow-phone.svg"><img src=".github/flow.svg" width="100%" alt="How Fake news check works: Paste an article, then Strip the text, then Weigh the words, then Decision tree, then Reliable or not, then Labelled news, then Training"></picture></a>
+<picture><source media="(max-width: 600px)" srcset=".github/flow-phone.svg"><img src=".github/flow.svg" width="100%" alt="How Fake news check works: Paste an article, then Strip the text, then Weigh the words, then Decision tree, then Reliable or not, then Labelled news, then Training. One example, “SHOCKING: Doctors hate this!”: 1. “SHOCKING: Doctors hate this! Secret memo proves…” 2. shock · doctor · hate · secret · memo · prove 3. “Memo” is rare, so it weighs more than “doctor”. 4. Question by question, down the tree. 5. Unreliable. A calm report about a bridge comes out as reliable."></picture>
 
 <details><summary>The same steps in words, with the files that do them</summary>
 
