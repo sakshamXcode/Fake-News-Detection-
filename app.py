@@ -65,7 +65,8 @@ if st.button("Predict"):
         print(f"Prediction: {prediction[0]}")  # Log the prediction result
 
         # Display results based on prediction in Streamlit UI
-        if prediction == [0]:  # Reliable news
+        verdict = str(prediction[0]).upper()  # the model answers with the words REAL or FAKE
+        if verdict in ("REAL", "0"):  # Reliable news
             st.success("✅ This news is classified as **Reliable**.")
-        elif prediction == [1]:  # Unreliable news
+        elif verdict in ("FAKE", "1"):  # Unreliable news
             st.warning("❌ This news is classified as **Unreliable**.")
